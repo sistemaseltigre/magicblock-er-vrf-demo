@@ -1,0 +1,23 @@
+# Anchor build artifacts
+target/
+.anchor/
+test-ledger/
+
+# Rust
+**/*.rs.bk
+Cargo.lock
+
+# IDL and types (keep these for deployment)
+# Uncomment if you want to ignore them:
+# target/idl/
+# target/types/
+
+# Node modules (if using TypeScript tests)
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store

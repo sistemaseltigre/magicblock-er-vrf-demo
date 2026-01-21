@@ -1,0 +1,15 @@
+{
+  "name": "magiblock-demo",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node src/test_er_session.js",
+    "demo:er": "node src/demo_er_vrf.js",
+    "demo:vrf": "node src/demo_vrf_root.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.3",
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.11.0"
+  }
+}
